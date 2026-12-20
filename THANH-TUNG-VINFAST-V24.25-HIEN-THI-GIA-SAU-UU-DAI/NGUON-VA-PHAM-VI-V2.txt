@@ -1,0 +1,7 @@
+NGUON VA PHAM VI BAN V2
+- Nen: THANH-TUNG-VINFAST-HOAN-THIEN-TRACKING-07-12-2026-V3.zip
+- Cong cu tra gop: chi lay khu vuc finance-support, CSS premium va JS tinh lich tra no tu THANH-TUNG-VINFAST-TRA-GOP-DE-HIEU-09-12-2026.zip
+- Chatbot: lay widget va backend Apps Script tu CHATBOT-TICH-HOP-V1.
+- Giu QR Zalo zalo-qr-thanh-tung.webp va README tracking cua V3.
+- Khong nhap cac thay doi khac cua goi tra gop 09/12 vao website V3.
+- Khong bao gom API key Gemini hay URL Apps Script cua nguoi dung.
