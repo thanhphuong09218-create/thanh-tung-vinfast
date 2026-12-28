@@ -1,0 +1,1 @@
+Icon chatbot đã được thêm vào assets/chatbot-mascot-thanh-tung.png. Nút chatbot hiển thị phía trên Zalo; desktop cách Zalo theo chiều dọc, mobile nằm trên thanh liên hệ cuối màn hình và nút Zalo.
